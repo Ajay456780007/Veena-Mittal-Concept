@@ -1,0 +1,8 @@
+ROI Extraction: Shape change to 100,100,3
+Add GAN architecture in both P2 and P3,
+
+Sample Image from Feature Extraction for both the papers.
+
+ADD model Architecture to both the papers 
+
+Find GAN Link from Miskeen ALi Paper 2 
